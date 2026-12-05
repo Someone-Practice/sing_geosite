@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "hupu.com",
+        "hupucdn.com",
+        "shihuo.cn",
+        "shihuocdn.cn",
+        "hoopchina.com.cn"
+      ]
+    }
+  ]
+}
